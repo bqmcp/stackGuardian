@@ -1,0 +1,104 @@
+[2025-07-22T07:59:58Z] [INFO] - Starting deployment d-a1b2c3d4 for service api-gateway
+[2025-07-22T08:00:05Z] [INFO] - Service api-gateway version 1.2.0 running successfully
+[2025-07-22T08:05:15Z] [INFO] - User user-123 authenticated successfully. trace_id=abc-123
+[2025-07-22T08:15:20Z] [INFO] - Starting deployment d-e5f6g7h8 for service user-service
+[2025-07-22T08:15:50Z] [DEBUG] - Database migration script 20250722_add_user_prefs.sql executed for user-service
+[2025-07-22T08:16:01Z] [INFO] - Service user-service version 2.1.3 running successfully
+[2025-07-22T08:16:30Z] [DEBUG] - Profile data requested for user-456. trace_id=def-456
+[2025-07-22T10:30:08Z] [INFO] - Starting deployment d-i9j0k1l2 for service api-gateway
+[2025-07-22T10:30:45Z] [ERROR] - Deployment d-i9j0k1l2 failed: connection to redis at cache.internal:6379 timed out after 30s. ErrorCode: 504
+[2025-07-22T10:31:00Z] [WARN] - Rollback initiated for service api-gateway to version 1.2.0. triggered_by_failure=d-i9j0k1l2
+[2025-07-22T11:00:00Z] [INFO] - Starting deployment d-m3n4o5p6 for service api-gateway
+[2025-07-22T11:00:15Z] [INFO] - Service api-gateway version 1.2.0 running successfully after rollback.
+[2025-07-23T14:04:55Z] [INFO] - Starting deployment d-q7r8s9t0 for service notification-service
+[2025-07-23T14:05:30Z] [INFO] - Service notification-service version 1.0.0 running successfully
+[2025-07-24T08:50:00Z] [DEBUG] - Performing health check on user-service database
+[2025-07-24T09:00:40Z] [INFO] - Starting deployment d-u1v2w3x4 for service user-service
+[2025-07-24T09:01:15Z] [INFO] - Service user-service version 2.2.0 running successfully
+[2025-07-25T16:19:50Z] [INFO] - Starting deployment d-y5z6a7b8 for service billing-service
+[2025-07-25T16:20:30Z] [INFO] - Service billing-service version 3.0.1 running successfully
+[2025-07-25T18:30:00Z] [WARN] - High latency detected on user-service endpoint /profile/user-456. Response time: 850ms
+[2025-07-28T09:59:58Z] [INFO] - Starting deployment d-c9d0e1f2 for service search-service
+[2025-07-28T10:00:45Z] [INFO] - Service search-service version 1.0.0 running successfully
+[2025-07-29T11:29:59Z] [INFO] - Starting deployment d-g3h4i5j6 for service auth-service
+[2025-07-29T11:30:25Z] [INFO] - Service auth-service version 1.1.0 running successfully
+[2025-07-29T11:35:00Z] [INFO] - New account created for user-999.
+[2025-07-30T10:02:30Z] [DEBUG] - Search result clicked. user_id=user-123 item_id=item-abc
+[2025-08-01T13:59:55Z] [INFO] - Starting deployment d-k7l8m9n0 for service user-service
+[2025-08-01T14:00:30Z] [INFO] - Service user-service version 2.2.1 running successfully
+[2025-08-02T16:44:58Z] [INFO] - Starting deployment d-o1p2q3r4 for service search-service
+[2025-08-02T16:45:50Z] [ERROR] - Deployment d-o1p2q3r4 failed: Elasticsearch cluster at search.internal:9200 is in RED state. ErrorCode: 503
+[2025-08-02T16:46:00Z] [WARN] - Rollback initiated for service search-service to version 1.0.0. triggered_by_failure=d-o1p2q3r4
+[2025-08-02T17:15:00Z] [INFO] - Starting deployment d-s5t6u7v8 for service search-service
+[2025-08-02T17:15:40Z] [INFO] - Service search-service version 1.0.0 running successfully after rollback.
+[2025-08-04T15:25:00Z] [INFO] - Successful checkout for user-123. amount=99.99 currency=USD trace_id=ghi-789
+[2025-08-05T08:59:59Z] [INFO] - Starting deployment d-w9x0y1z2 for service api-gateway
+[2025-08-05T09:00:20Z] [INFO] - Service api-gateway version 1.3.0 running successfully
+[2025-08-06T11:59:58Z] [INFO] - Starting deployment d-a3b4c5d6 for service billing-service
+[2025-08-06T12:00:35Z] [INFO] - Service billing-service version 3.1.0 running successfully
+[2025-08-07T17:59:55Z] [INFO] - Starting deployment d-e7f8g9h0 for service data-pipeline-worker in staging
+[2025-08-07T18:00:10Z] [INFO] - Service data-pipeline-worker version 1.0.0 running successfully
+[2025-08-10T10:20:28Z] [INFO] - Starting deployment d-i1j2k3l4 for service auth-service
+[2025-08-10T10:20:55Z] [INFO] - Service auth-service version 1.1.2 running successfully
+[2025-08-10T10:30:00Z] [INFO] - Password changed for user-123.
+[2025-08-12T10:59:58Z] [INFO] - Starting deployment d-m5n6o7p8 for service user-service
+[2025-08-12T11:00:29Z] [INFO] - Service user-service version 2.3.0 running successfully
+[2025-08-15T15:29:57Z] [INFO] - Starting deployment d-q9r0s1t2 for service notification-service
+[2025-08-15T15:30:21Z] [INFO] - Service notification-service version 1.1.0 running successfully
+[2025-08-18T09:29:56Z] [INFO] - Starting deployment d-u3v4w5x6 for service api-gateway
+[2025-08-18T09:30:25Z] [INFO] - Service api-gateway version 1.3.1 running successfully
+[2025-08-20T12:59:59Z] [INFO] - Starting deployment d-y7z8a9b0 for service search-service
+[2025-08-20T13:00:40Z] [INFO] - Service search-service version 1.1.0 running successfully
+[2025-08-21T16:59:58Z] [INFO] - Starting deployment d-c1d2e3f4 for service billing-service
+[2025-08-21T17:00:50Z] [ERROR] - Deployment d-c1d2e3f4 failed: DatabaseMigrationError: relation "tax_rates" already exists on billing_db. ErrorCode: 500
+[2025-08-21T17:01:00Z] [WARN] - Rollback initiated for service billing-service to version 3.1.0. triggered_by_failure=d-c1d2e3f4
+[2025-08-21T17:30:00Z] [INFO] - Starting deployment d-g5h6i7j8 for service billing-service
+[2025-08-21T17:30:30Z] [INFO] - Service billing-service version 3.1.0 running successfully after rollback.
+[2025-08-22T10:00:00Z] [DEBUG] - Updating payment method. user_id=user-101
+[2025-08-25T09:59:59Z] [INFO] - Starting deployment d-k9l0m1n2 for service user-service
+[2025-08-25T10:00:25Z] [INFO] - Service user-service version 2.3.1 running successfully
+[2025-08-28T14:44:59Z] [INFO] - Starting deployment d-o3p4q5r6 for service auth-service
+[2025-08-28T14:45:20Z] [INFO] - Service auth-service version 1.2.0 running successfully
+[2025-08-28T15:00:00Z] [INFO] - Password reset token generated for user-101.
+[2025-09-01T18:59:58Z] [INFO] - Starting deployment d-s7t8u9v0 for service data-pipeline-worker in staging
+[2025-09-01T19:00:15Z] [INFO] - Service data-pipeline-worker version 1.1.0 running successfully
+[2025-09-02T09:59:59Z] [INFO] - Starting deployment d-w1x2y3z4 for service api-gateway
+[2025-09-02T10:00:22Z] [INFO] - Service api-gateway version 1.4.0 running successfully
+[2025-09-03T10:59:57Z] [INFO] - Starting deployment d-a5b6c7d8 for service search-service
+[2025-09-03T11:00:45Z] [INFO] - Service search-service version 1.2.0 running successfully
+[2025-09-05T09:29:59Z] [INFO] - Starting deployment d-e9f0g1h2 for service user-service
+[2025-09-05T09:30:33Z] [INFO] - Service user-service version 2.4.0 running successfully
+[2025-09-06T13:19:58Z] [INFO] - Starting deployment d-i3j4k5l6 for service billing-service
+[2025-09-06T13:20:30Z] [INFO] - Service billing-service version 3.1.1 running successfully
+[2025-09-08T15:59:59Z] [INFO] - Starting deployment d-m7n8o9p0 for service notification-service
+[2025-09-08T16:00:18Z] [INFO] - Service notification-service version 1.2.0 running successfully
+[2025-09-10T10:59:59Z] [INFO] - Starting deployment d-q1r2s3t4 for service auth-service
+[2025-09-10T11:00:21Z] [INFO] - Service auth-service version 1.2.1 running successfully
+[2025-09-11T10:14:58Z] [INFO] - Starting deployment d-u5v6w7x8 for service api-gateway
+[2025-09-11T10:15:35Z] [ERROR] - Deployment d-u5v6w7x8 failed: Health check failed for upstream service user-service at user.internal:80. ErrorCode: 502
+[2025-09-11T10:16:00Z] [WARN] - Rollback initiated for service api-gateway to version 1.4.0. triggered_by_failure=d-u5v6w7x8
+[2025-09-11T10:45:00Z] [INFO] - Starting deployment d-y9z0a1b2 for service api-gateway
+[2025-09-11T10:45:25Z] [INFO] - Service api-gateway version 1.4.0 running successfully after rollback.
+[2025-09-11T12:00:00Z] [WARN] - Unusually high login attempts from IP 203.0.113.75. Potential brute force attack.
+[2025-09-12T13:59:59Z] [INFO] - Starting deployment d-c3d4e5f6 for service user-service
+[2025-09-12T14:00:29Z] [INFO] - Service user-service version 2.4.1 running successfully
+[2025-09-12T14:59:59Z] [INFO] - Starting deployment d-g7h8i9j0 for service api-gateway
+[2025-09-12T15:00:25Z] [INFO] - Service api-gateway version 1.4.1 running successfully
+[2025-10-21T10:05:00Z] [INFO] - Successful checkout for user-123. amount=142.50 currency=USD trace_id=jkl-012
+[2025-10-22T11:00:00Z] [DEBUG] - Auth token validated for user-456. trace_id=mno-345
+[2025-10-23T12:00:00Z] [ERROR] - NullPointerException at com.example.UserService.getProfile(UserService.java:112) for user_id=user-789. ErrorCode: 500
+[2025-10-24T13:00:00Z] [INFO] - User user-101 authenticated successfully. trace_id=pqr-678
+[2025-10-25T14:00:00Z] [DEBUG] - SMS sent to user-999. provider=Twillio
+[2025-10-26T15:00:00Z] [INFO] - User user-123 logged out.
+[2025-10-27T16:00:00Z] [WARN] - Elasticsearch query took 3500ms for user-456. Query: {'match': {'product': 'widget'}}
+[2025-10-28T17:00:00Z] [DEBUG] - Invoice requested. user_id=user-789 invoice_id=inv-0023
+[2025-10-29T18:00:00Z] [DEBUG] - Search query executed. user_id=user-101 latency=55ms
+[2025-10-30T19:00:00Z] [DEBUG] - Item details viewed. user_id=user-999 item_id=item-xyz
+[2025-10-31T20:00:00Z] [INFO] - Profile data fetched for user-123. trace_id=stu-901
+[2025-11-01T21:00:00Z] [ERROR] - Payment processor API returned status 503 for user-456. Retrying in 60s. ErrorCode: 503
+[2025-11-02T22:00:00Z] [INFO] - Password changed for user-789.
+This is a malformed log line.
+[2025-11-03T10:00:00Z] [INFO] - System maintenance window starting.
+[2025-11-03T12:00:00Z] [INFO] - System maintenance window finished.
+[ANOTHER BAD LINE] - This should be ignored
+[2025-11-04T09:00:00Z] [WARN] - S3 bucket 'user-uploads' is approaching quota limit (95% full).

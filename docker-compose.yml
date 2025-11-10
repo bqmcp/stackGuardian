@@ -1,0 +1,28 @@
+verseion : "1.1"
+
+services:
+postgres-db:
+image: postgres:13
+container-name: pgdb
+encironment:
+PG_USER : {DB_USER}
+PG_PASSWORD : {DB_PASSWORD}
+
+environments:
+dev : "https://stackguradian:dev:8080"
+uat : "https://stackguradian:uat:8081"
+prod : "https://stackguradian:prod:9080"
+
+pipeline-app:
+build :
+dockerfile : pgdb
+
+pgdb : healthcheck
+
+docker build pgdb-stackguardian .
+
+docker run pgdb-stackguardian
+
+docker tag "build the image"
+
+docker push
